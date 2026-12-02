@@ -1,0 +1,12 @@
+{
+  "icon": {
+    "id": "minecraft:diamond",
+    "components": {
+      "minecraft:item_model": "villager_vanity:armorer_mask"
+    }
+  },
+  "title": {"translate":"villager_vanity.source"},
+  "items": [
+    "villager_vanity:items"
+  ]
+}

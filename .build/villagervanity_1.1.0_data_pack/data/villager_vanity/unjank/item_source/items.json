@@ -1,0 +1,61 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "villager_vanity:hat_stand"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "villager_vanity:armorer_mask"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "villager_vanity:butcher_headband"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "villager_vanity:cartographer_monocle"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "villager_vanity:desert_cap"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "villager_vanity:farmer_hat"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "villager_vanity:fisherman_hat"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "villager_vanity:fletcher_hat"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "villager_vanity:librarian_book"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "villager_vanity:savanna_headband"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "villager_vanity:shepherd_hat"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "villager_vanity:snow_cap"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "villager_vanity:swamp_lilypad"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "villager_vanity:weaponsmith_eyepatch"
+    }
+  ]
+}

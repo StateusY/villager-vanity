@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "villager_vanity:item/desert_cap_item"
-  }
-}

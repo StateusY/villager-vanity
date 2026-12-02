@@ -1,0 +1,9 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "villager_vanity:hat_stand"
+    }
+  ]
+}

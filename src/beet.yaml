@@ -1,21 +1,21 @@
 data_pack:
     load: .
     min_format: [111,0]
-		max_format: [121,0]
-    zipped: true
+    max_format: [121,0]
+    pack_format: 121
 
 resource_pack:
     load: .
-    min_format: [69,0]
-    max_format: [97.1,0]
-    zipped: true
+    min_format: [67,0]
+    max_format: [98,0]
+    pack_format: 98
 
 require:
   - src.plugins.generate.load_hats
+  - src.plugins.unjank
 
 pipeline:
   - src.plugins.generate
-  - mecha
 
 output: .build
 

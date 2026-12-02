@@ -1,0 +1,27 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:player_head",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": {"translate":"item.villager_vanity.hat_stand","fallback":"ERROR: RESOURCE PACK NOT ENABLED"},
+                "minecraft:item_model": "villager_vanity:hat_stand",
+                "minecraft:custom_data": {"villager_vanity":{"block":{"type":"hat_stand"}},"smithed":{"ignore":{"functionality":true,"crafting":true}}},
+                "minecraft:profile": {"texture":"villager_vanity:block/transparent_head"},
+                "tooltip_display": {"hidden_components":["minecraft:profile"]},
+                "minecraft:rarity":"common",
+                "!minecraft:equippable": {}
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

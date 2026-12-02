@@ -1,0 +1,5 @@
+tellraw @a [{"translate":"villager_vanity.tooltip","font":"villager_vanity:tooltip","color":"white","italic":false},{text:" ","font":"minecraft:default"},{"translate":"villager_vanity.loaded","font":"minecraft:default"}]
+
+scoreboard objectives add villager_vanity.dummy dummy
+scoreboard objectives add villager_vanity.hit_count dummy
+scoreboard objectives add villager_vanity.hit_timer dummy

@@ -18,12 +18,14 @@ from typing import ClassVar, Literal
 from PIL import Image
 import logging
 import copy
+from .unjank import ItemSource
 
 class Hat(BaseModel):
     id: str
     name: str
     key: dict[str, str]
     pattern: list[str]
+    loot_table: str = None
 
 class HatDefinition(JsonFileBase[Hat]):
     scope: ClassVar[NamespaceFileScope] = ("hats",)
@@ -51,7 +53,7 @@ def generate_hats(ctx: Context):
         hat = ctx.data[HatDefinition][resource_location].data
 
         # Data stuff
-        generate_loot_table(ctx, hat)
+        hat.loot_table = generate_loot_table(ctx, hat)
         generate_recipe(ctx, hat)
         generate_recipe_unlock(ctx, hat)
         give_all(ctx, hat)
@@ -60,8 +62,12 @@ def generate_hats(ctx: Context):
         generate_texture_files(ctx, hat)
         add_translation(ctx, hat)
 
+        # Unjank stuff
+        generate_item_source(ctx, hat)
+
 def generate_loot_table(ctx: Context, hat: Hat):
     """Generate a loot table for a hat"""
+    loot_table = f"villager_vanity:{hat.id}"
 
     ctx.data[f"villager_vanity:{hat.id}"] = LootTable({
         "pools": [
@@ -91,6 +97,8 @@ def generate_loot_table(ctx: Context, hat: Hat):
             }
         ]
     })
+
+    return loot_table
 
 def generate_recipe(ctx: Context, hat: Hat):
     """Generate a recipe for a hat"""
@@ -162,21 +170,21 @@ def generate_texture_files(ctx: Context, hat: Hat):
                 ],
                 "model": {
                 "type": "minecraft:model",
-                "model": f"villager_vanity:item/{hat.id}"
+                "model": f"villager_vanity:item/headwear/{hat.id}"
                 }
             }
             ],
             "fallback": {
-            "type": "minecraft:model",
-            "model": f"villager_vanity:item/{hat.id}_item"
+                "type": "minecraft:model",
+                "model": f"villager_vanity:item/hat/{hat.id}"
             }
         }
     })
 
-    ctx.assets[f"villager_vanity:item/{hat.id}_item"] = Model({
+    ctx.assets[f"villager_vanity:item/hat/{hat.id}"] = Model({
         "parent": "minecraft:item/generated",
         "textures": {
-            "layer0": f"villager_vanity:item/{hat.id}_item"
+            "layer0": f"villager_vanity:item/hat/{hat.id}"
         }
     })
 
@@ -185,3 +193,9 @@ def add_translation(ctx: Context, hat: Hat):
     lang = ctx.assets.languages["villager_vanity:en_us"].data
     lang[f"item.villager_vanity.{hat.id}"] = hat.name
     ctx.assets["villager_vanity:en_us"] = Language(lang)
+
+def generate_item_source(ctx: Context, hat: Hat):
+    """Add a hat to an item source"""
+    item_source = ctx.data[ItemSource][f"villager_vanity:items"].data
+    item_source["items"].append({"type": "unjank:loot", "loot": hat.loot_table})
+    ctx.data[f"villager_vanity:items"] = ItemSource(item_source)

@@ -1,6 +1,9 @@
 {
     "villager_vanity.tooltip": "\ua001\ub001Villager Vanity",
     "villager_vanity.loaded" : "loaded!",
+    "villager_vanity.source": "Villager Vanity",
+
+    "item.villager_vanity.hat_stand": "Hat Stand",
     
     "item.villager_vanity.armorer_mask": "Armorer's Mask",
     "item.villager_vanity.butcher_headband": "Butcher's Headband",
@@ -14,5 +17,9 @@
     "item.villager_vanity.shepherd_hat": "Shepherd's Cap",
     "item.villager_vanity.snow_cap": "Snowy Cap",
     "item.villager_vanity.swamp_lilypad": "Wet Lilypad",
-    "item.villager_vanity.weaponsmith_eyepatch": "Weaponsmith's Eyepatch"
+    "item.villager_vanity.weaponsmith_eyepatch": "Weaponsmith's Eyepatch",
+
+    "jade.modName.villager_vanity": "Villager Vanity",
+    "itemGroup.villager_vanity": "Villager Vanity"
+  
 }

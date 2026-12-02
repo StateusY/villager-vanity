@@ -1,0 +1,21 @@
+{
+  "pack": {
+    "description": [
+      [
+        {
+          "text": "Villager hats now at your door!"
+        }
+      ]
+    ],
+    "pack_format": 98,
+    "min_format": [
+      67,
+      0
+    ],
+    "max_format": [
+      98,
+      0
+    ]
+  },
+  "id": "villager_vanity"
+}
