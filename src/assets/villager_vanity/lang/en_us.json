@@ -1,14 +1,20 @@
 {
     "villager_vanity.tooltip": "\ua001\ub001Villager Vanity",
     "villager_vanity.loaded" : "loaded!",
+
     "villager_vanity.source": "Villager Vanity",
+    "villager_vanity.dialog.description": "Villagers get cool hats, why don't we?",
+    "villager_vanity.dialog.info": "%1$s - %2$s\nBy Stateus and Pan_Womsacz",
+    "villager_vanity.update": "Hats now Holding",
+    "villager_vanity.version": "1.1.0",
+    "villager_vanity.dialog.website": "Website",
+    "villager_vanity.dialog.issues": "Issues",
 
     "item.villager_vanity.hat_stand": "Hat Stand",
     
     "item.villager_vanity.armorer_mask": "Armorer's Mask",
     "item.villager_vanity.butcher_headband": "Butcher's Headband",
     "item.villager_vanity.cartographer_monocle": "Cartographer's Monocle",
-    "item.villager_vanity.desert_cap": "Dusty Cap",
     "item.villager_vanity.farmer_hat": "Farmer's Hat",
     "item.villager_vanity.fisherman_hat": "Fisherman's Hat",
     "item.villager_vanity.fletcher_hat": "Fletcher's Cap",

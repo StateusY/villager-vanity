@@ -1,0 +1,1 @@
+loot give @s loot villager_vanity:hat_stand

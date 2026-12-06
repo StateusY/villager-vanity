@@ -8,8 +8,73 @@
           "head"
         ],
         "model": {
-          "type": "minecraft:model",
-          "model": "villager_vanity:block/hat_stand"
+          "type": "minecraft:range_dispatch",
+          "property": "minecraft:custom_model_data",
+          "entries": [
+            {
+              "threshold": 0,
+              "model": {
+                "type": "minecraft:model",
+                "model": "villager_vanity:block/hat_stand/variant_1"
+              }
+            },
+            {
+              "threshold": 1,
+              "model": {
+                "type": "minecraft:model",
+                "model": "villager_vanity:block/hat_stand/variant_2"
+              }
+            },
+            {
+              "threshold": 2,
+              "model": {
+                "type": "minecraft:model",
+                "model": "villager_vanity:block/hat_stand/variant_3"
+              }
+            },
+            {
+              "threshold": 3,
+              "model": {
+                "type": "minecraft:model",
+                "model": "villager_vanity:block/hat_stand/variant_4"
+              }
+            },
+            {
+              "threshold": 4,
+              "model": {
+                "type": "minecraft:model",
+                "model": "villager_vanity:block/hat_stand/variant_5"
+              }
+            },
+            {
+              "threshold": 5,
+              "model": {
+                "type": "minecraft:model",
+                "model": "villager_vanity:block/hat_stand/variant_6"
+              }
+            },
+            {
+              "threshold": 6,
+              "model": {
+                "type": "minecraft:model",
+                "model": "villager_vanity:block/hat_stand/variant_7"
+              }
+            },
+            {
+              "threshold": 7,
+              "model": {
+                "type": "minecraft:model",
+                "model": "villager_vanity:block/hat_stand/variant_jarona"
+              }
+            },
+            {
+              "threshold": 8,
+              "model": {
+                "type": "minecraft:model",
+                "model": "villager_vanity:block/hat_stand/variant_robloxface"
+              }
+            }
+          ]
         }
       }
     ],

@@ -3,8 +3,8 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [32, 32],
 	"textures": {
-		"0": "villager_vanity:block/hat_stand",
-		"particle": "villager_vanity:block/hat_stand"
+		"0": "villager_vanity:block/hat_stand/variant_1",
+		"particle": "villager_vanity:block/hat_stand/variant_1"
 	},
 	"elements": [
 		{

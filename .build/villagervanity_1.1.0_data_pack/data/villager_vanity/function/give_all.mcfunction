@@ -1,3 +1,4 @@
+loot give @s loot villager_vanity:hat_stand
 loot give @s loot villager_vanity:armorer_mask
 loot give @s loot villager_vanity:butcher_headband
 loot give @s loot villager_vanity:cartographer_monocle

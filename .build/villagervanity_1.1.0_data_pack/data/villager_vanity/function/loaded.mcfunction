@@ -3,3 +3,4 @@ tellraw @a [{"translate":"villager_vanity.tooltip","font":"villager_vanity:toolt
 scoreboard objectives add villager_vanity.dummy dummy
 scoreboard objectives add villager_vanity.hit_count dummy
 scoreboard objectives add villager_vanity.hit_timer dummy
+scoreboard objectives add villager_vanity.rand_var_unweighed dummy
