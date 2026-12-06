@@ -1,3 +1,5 @@
+# FROM villager_vanity:blocks/setup
+
 scoreboard players set $rotation villager_vanity.dummy 0
 
 execute if block ~ ~ ~ minecraft:player_head[rotation=0] run scoreboard players set $rotation villager_vanity.dummy -1800

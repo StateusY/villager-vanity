@@ -1,4 +1,9 @@
+# FROM villager_vanity:hat_stand/interact/main
+
+# check player
 execute on target unless entity @s[tag=villager_vanity.interact_hat_stand] run return fail
+execute on target if items entity @s weapon.mainhand *[minecraft:custom_data~{"villager_vanity":{"block":{}}}] run return fail
+execute on target if items entity @s weapon.mainhand *[minecraft:custom_data~{"cnk":{"block":{}}}] run return fail
 execute on target unless predicate villager_vanity:hat_stand unless items entity @s weapon.mainhand #villager_vanity:hat_stand_vanilla run return fail
 
 data remove entity @s interaction

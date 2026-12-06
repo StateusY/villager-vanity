@@ -1,3 +1,5 @@
+# FROM villager_vanity:block (adv)
+
 advancement revoke @s only villager_vanity:block
 
 execute store result score $reach villager_vanity.dummy run attribute @s minecraft:block_interaction_range get 2

@@ -1,3 +1,5 @@
+# FROM villager_vanity:interact_hat_stand (adv)
+
 advancement revoke @s only villager_vanity:interact_hat_stand
 
 tag @s add villager_vanity.interact_hat_stand

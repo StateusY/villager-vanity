@@ -1,3 +1,5 @@
+# FROM villager_vanity:hat_stand/hit/main
+
 execute on target unless entity @s[tag=villager_vanity.hit_hat_stand] run return fail
 
 data remove entity @s attack

@@ -1,3 +1,5 @@
+# FROM villager_vanity:hat_stand/hit/on_interaction
+
 execute on passengers if entity @s[type=minecraft:item_display,tag=villager_vanity.hat_stand_item] at @s run return run function villager_vanity:hat_stand/item/remove
 
 scoreboard players add @s villager_vanity.hit_count 1

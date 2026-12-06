@@ -1,3 +1,5 @@
+# FROM villager_vanity:hat_stand/item/remove
+
 $loot spawn ~ ~-0.3 ~ loot {\
   "pools": [\
     {\

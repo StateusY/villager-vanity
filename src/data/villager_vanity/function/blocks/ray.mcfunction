@@ -1,3 +1,5 @@
+# FROM villager_vanity:blocks/ray OR villager_vanity:blocks/place
+
 execute if block ~ ~ ~ #villager_vanity:player_heads if data block ~ ~ ~ components."minecraft:custom_data".villager_vanity.block align xyz positioned ~0.5 ~ ~0.5 run return run function villager_vanity:blocks/setup
 execute positioned ~ ~1 ~ if block ~ ~ ~ #villager_vanity:player_heads if data block ~ ~ ~ components."minecraft:custom_data".villager_vanity.block align xyz positioned ~0.5 ~ ~0.5 run return run function villager_vanity:blocks/setup
 execute positioned ~ ~-1 ~ if block ~ ~ ~ #villager_vanity:player_heads if data block ~ ~ ~ components."minecraft:custom_data".villager_vanity.block align xyz positioned ~0.5 ~ ~0.5 run return run function villager_vanity:blocks/setup

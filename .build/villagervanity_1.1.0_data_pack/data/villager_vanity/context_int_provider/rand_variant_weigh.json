@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:number_dispatcher",
+  "cases": [
+    {"condition":{"type":"minecraft:entity_scores","entity":"this","scores":{"villager_vanity.rand_var_unweighed":1}}, "value":0},
+    {"condition":{"type":"minecraft:entity_scores","entity":"this","scores":{"villager_vanity.rand_var_unweighed":2}}, "value":0},
+    {"condition":{"type":"minecraft:entity_scores","entity":"this","scores":{"villager_vanity.rand_var_unweighed":3}}, "value":0},
+    {"condition":{"type":"minecraft:entity_scores","entity":"this","scores":{"villager_vanity.rand_var_unweighed":4}}, "value":0},
+    {"condition":{"type":"minecraft:entity_scores","entity":"this","scores":{"villager_vanity.rand_var_unweighed":5}}, "value":1},
+    {"condition":{"type":"minecraft:entity_scores","entity":"this","scores":{"villager_vanity.rand_var_unweighed":6}}, "value":1},
+    {"condition":{"type":"minecraft:entity_scores","entity":"this","scores":{"villager_vanity.rand_var_unweighed":7}}, "value":1},
+    {"condition":{"type":"minecraft:entity_scores","entity":"this","scores":{"villager_vanity.rand_var_unweighed":8}}, "value":1},
+    {"condition":{"type":"minecraft:entity_scores","entity":"this","scores":{"villager_vanity.rand_var_unweighed":9}}, "value":2},
+    {"condition":{"type":"minecraft:entity_scores","entity":"this","scores":{"villager_vanity.rand_var_unweighed":10}}, "value":2},
+    {"condition":{"type":"minecraft:entity_scores","entity":"this","scores":{"villager_vanity.rand_var_unweighed":11}}, "value":2},
+    {"condition":{"type":"minecraft:entity_scores","entity":"this","scores":{"villager_vanity.rand_var_unweighed":12}}, "value":2},
+    {"condition":{"type":"minecraft:entity_scores","entity":"this","scores":{"villager_vanity.rand_var_unweighed":13}}, "value":3},
+    {"condition":{"type":"minecraft:entity_scores","entity":"this","scores":{"villager_vanity.rand_var_unweighed":14}}, "value":3},
+    {"condition":{"type":"minecraft:entity_scores","entity":"this","scores":{"villager_vanity.rand_var_unweighed":15}}, "value":3},
+    {"condition":{"type":"minecraft:entity_scores","entity":"this","scores":{"villager_vanity.rand_var_unweighed":16}}, "value":4},
+    {"condition":{"type":"minecraft:entity_scores","entity":"this","scores":{"villager_vanity.rand_var_unweighed":17}}, "value":4},
+    {"condition":{"type":"minecraft:entity_scores","entity":"this","scores":{"villager_vanity.rand_var_unweighed":18}}, "value":4},
+    {"condition":{"type":"minecraft:entity_scores","entity":"this","scores":{"villager_vanity.rand_var_unweighed":19}}, "value":5},
+    {"condition":{"type":"minecraft:entity_scores","entity":"this","scores":{"villager_vanity.rand_var_unweighed":20}}, "value":5},
+    {"condition":{"type":"minecraft:entity_scores","entity":"this","scores":{"villager_vanity.rand_var_unweighed":21}}, "value":5},
+    {"condition":{"type":"minecraft:entity_scores","entity":"this","scores":{"villager_vanity.rand_var_unweighed":22}}, "value":6},
+    {"condition":{"type":"minecraft:entity_scores","entity":"this","scores":{"villager_vanity.rand_var_unweighed":23}}, "value":6},
+    {"condition":{"type":"minecraft:entity_scores","entity":"this","scores":{"villager_vanity.rand_var_unweighed":24}}, "value":7},
+    {"condition":{"type":"minecraft:entity_scores","entity":"this","scores":{"villager_vanity.rand_var_unweighed":25}}, "value":8}
+  ]
+}

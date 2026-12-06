@@ -1,3 +1,5 @@
+# FROM villager_vanity:blocks/ray
+
 function villager_vanity:blocks/rotation
 
 data modify storage villager_vanity:temp item_name set from block ~ ~ ~ components."minecraft:item_name"

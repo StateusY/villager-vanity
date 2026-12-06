@@ -1,17 +1,20 @@
 # inspired by crop_and_kettle
 
 from beet import (
+    Advancement,
     Context,
     FileDeserialize,
-    JsonFileBase,
-    NamespaceFileScope,
-    LootTable,
-    Recipe,
+    Font,
+    Function,
+    FunctionTag,
     ItemModel,
-    Model,
+    JsonFileBase,
     Language,
-    Advancement,
-    Function
+    LootTable,
+    Model,
+    NamespaceFileScope,
+    Texture,
+    Recipe
 )
 from pydantic import BaseModel, Field
 from typing import ClassVar, Literal
