@@ -1,0 +1,12 @@
+{
+    "block.hat_stand.jarona": {
+        "sounds": [
+            {
+                "name": "villager_vanity:hat_stand/jarona",
+                "stream": true,
+                "attenuation_distance": 6
+            }
+        ],
+        "subtitle": "subtitles.villager_vanity.block.hat_stand.jarona"
+    }
+}

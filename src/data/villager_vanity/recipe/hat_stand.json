@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "W": "minecraft:stripped_oak_wood",
+    "S": "minecraft:smooth_stone_slab"
+  },
+  "pattern": [
+    "W",
+    "S"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:player_head",
+    "components": {
+      "minecraft:item_name": {"translate":"item.villager_vanity.hat_stand","fallback":"ERROR: RESOURCE PACK NOT ENABLED"},
+      "minecraft:item_model": "villager_vanity:hat_stand",
+      "minecraft:custom_data": {"villager_vanity":{"block":{"type":"hat_stand"}},"smithed":{"ignore":{"functionality":true,"crafting":true}}},
+      "minecraft:profile": {"texture":"villager_vanity:block/transparent_head"},
+      "tooltip_display": {"hidden_components":["minecraft:profile"]},
+      "minecraft:rarity":"common",
+      "!minecraft:equippable": {}
+    }
+  }
+}
