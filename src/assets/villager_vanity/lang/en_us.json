@@ -9,6 +9,11 @@
     "villager_vanity.version": "1.1.0",
     "villager_vanity.dialog.website": "Website",
     "villager_vanity.dialog.issues": "Issues",
+    "villager_vanity.dialog.credits": "Credits",
+    "villager_vanity.dialog.credit_desc": "Thanks to all these wonderful people for their help on this project. Yippee!",
+    "villager_vanity.dialog.credits.ActuallyBlue": "ActuallyBlue - Optimization",
+    "villager_vanity.dialog.credits.MaybeJake": "MaybeJake - Block Placement Code",
+
 
     "item.villager_vanity.hat_stand": "Hat Stand",
     

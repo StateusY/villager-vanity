@@ -1,7 +1,7 @@
 # FROM villager_vanity:blocks/switch
 
 # SFX
-playsound minecraft:block.bamboo_wood.place block @a ~ ~ ~ 1 2
+playsound minecraft:block.bamboo_wood.place block @a[distance=..20] ~ ~ ~ 1 2
 
 # rotation
 data modify storage villager_vanity:temp rotation set value 0

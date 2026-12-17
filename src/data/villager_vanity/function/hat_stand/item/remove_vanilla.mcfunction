@@ -1,4 +1,5 @@
 # FROM villager_vanity:hat_stand/item/main
+# executes as armor stand
 
 # hand motion
 swing @p[tag=villager_vanity.interact_hat_stand,distance=..20] mainhand
@@ -8,11 +9,10 @@ tag @n[type=minecraft:item_display,tag=villager_vanity.hat_stand] remove village
 tag @n[type=minecraft:item_display,tag=villager_vanity.hat_stand] remove villager_vanity.armor_stand
 
 # SFX
-playsound minecraft:block.bamboo_wood.step block @a ~ ~ ~ 1 2
+playsound minecraft:block.bamboo_wood.step block @a[distance=..20] ~ ~ ~ 1 2
 
 # drop item
-execute if data entity @s equipment.head.components run function villager_vanity:hat_stand/item/item_macro_components with entity @s equipment.head
-execute unless data entity @s equipment.head.components run function villager_vanity:hat_stand/item/item_macro with entity @s equipment.head
+loot spawn ~ ~ ~ loot {type:entity,pools:[{rolls:1,entries:[{type:slots,slot_source:{type:slot_range,source:this,slots:"armor.head"}}]}]}
 
-# remove armor stand
-kill @s
+# remove item
+item replace entity @s armor.head with air

@@ -1,0 +1,8 @@
+Sorted from most to least important
+
+- predicates (if in selector) are more optimal than subcommands
+- specify criteria when revoking an advancement
+- distance selectors to particles and playsounds
+- move type selectors to the end of the chain
+
+Also `#villager_vanity:air` can instead be replaced with `#air` if you're fine with ignoring light, add `#air` to it, or use `#replaceable`. All depends on how strict you want it to be

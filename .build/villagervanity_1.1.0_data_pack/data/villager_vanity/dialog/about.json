@@ -36,6 +36,14 @@
         "type": "open_url",
         "url": "https://github.com/StateusY/villager-vanity/issues"
       }
+    },
+    {
+      "label": {"translate":"villager_vanity.dialog.credits"},
+      "width": 150,
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "villager_vanity:credits"
+      }
     }
   ],
   "exit_action": {

@@ -22,7 +22,8 @@
                 "minecraft:lore": [{"translate":"villager_vanity.tooltip","font":"villager_vanity:tooltip","color":"white","italic":false}],
       "!minecraft:food": {},
       "minecraft:equippable": {
-        "slot": "head"
+        "slot": "head",
+        "equip_sound": "item.armor.equip_generic"
       }
     }
   }

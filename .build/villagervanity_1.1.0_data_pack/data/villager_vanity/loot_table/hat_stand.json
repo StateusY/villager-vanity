@@ -14,6 +14,7 @@
                 "minecraft:item_model": "villager_vanity:hat_stand",
                 "minecraft:custom_data": {"villager_vanity":{"block":{"type":"hat_stand"}},"smithed":{"ignore":{"functionality":true,"crafting":true}}},
                 "minecraft:profile": {"texture":"villager_vanity:block/transparent_head"},
+                "minecraft:lore": [{"translate":"villager_vanity.tooltip","font":"villager_vanity:tooltip","color":"white","italic":false}],
                 "tooltip_display": {"hidden_components":["minecraft:profile"]},
                 "minecraft:rarity":"common",
                 "!minecraft:equippable": {}

@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:notice",
+    "title": {
+    "translate": "villager_vanity.dialog.credits"
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": {"translate":"villager_vanity.dialog.credit_desc"},
+      "width": 300
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {"text":"---"},
+      "width": 300
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {"translate":"villager_vanity.dialog.credits.ActuallyBlue"},
+      "width": 300
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {"translate":"villager_vanity.dialog.credits.MaybeJake"},
+      "width": 300
+    }
+  ]
+}

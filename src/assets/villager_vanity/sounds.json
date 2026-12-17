@@ -4,7 +4,8 @@
             {
                 "name": "villager_vanity:hat_stand/jarona",
                 "stream": true,
-                "attenuation_distance": 6
+                "attenuation_distance": 6,
+                "volume": 0.5
             }
         ],
         "subtitle": "subtitles.villager_vanity.block.hat_stand.jarona"

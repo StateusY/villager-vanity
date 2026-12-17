@@ -1,6 +1,7 @@
 minecraft: "26.2"
 pipeline:
   - extend: src
+  - src.plugins.release
 
 output: .build
 

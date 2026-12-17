@@ -4,3 +4,4 @@ $summon item_display ~ ~ ~ {item_display:"head",Tags:["villager_vanity.hat_stand
     [\
         {id:"minecraft:interaction",Tags:["villager_vanity.hat_stand_interaction","smithed.block","smithed.entity","smithed.strict"],height:0.65,width:0.65}\
     ]}
+$summon armor_stand ~ ~-0.64 ~ {Invulnerable:1b,Small:1b,DisabledSlots:4144959,Tags:["villager_vanity.hat_stand_vanilla"],NoGravity:1b,attributes:[{id:"minecraft:scale",base:1.2}],Invisible:1b,Rotation:[$(rotation),0.0],Marker:1b}
